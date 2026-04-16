@@ -54,9 +54,3 @@ src
 ├─ store               # Vuex 状态管理
 ├─ utils               # 工具函数（request / debounce）
 └─ views               # 页面（Login / Home / Cart / Order / Admin）
-
-## Local Development
-
-```bash
-npm install
-npm run serve
